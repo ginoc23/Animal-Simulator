@@ -1,0 +1,13 @@
+name: move-gdal
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - gdal=3.13.*
+  - numpy
+  - pandas
+  - matplotlib
+  - pillow
+  # OpenBLAS avoids a Windows MKL DLL failure observed during Matplotlib layout.
+  - libblas=*=*openblas
+

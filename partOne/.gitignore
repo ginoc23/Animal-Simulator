@@ -1,0 +1,18 @@
+# Reproducible local environment
+.conda/
+
+# Generated simulation and terrain products
+animalSim_*_output/
+synthetic_terrain_output/
+
+# Python/editor/OS artifacts
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary analysis/session files
+.Rhistory
+*.tmp

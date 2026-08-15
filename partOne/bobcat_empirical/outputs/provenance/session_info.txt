@@ -1,0 +1,28 @@
+R version 4.5.3 (2026-03-11 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United States.utf8 
+[2] LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] bit64_4.6.0-1 bit_4.6.0    
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.5.3     magrittr_2.0.4     class_7.3-23       tools_4.5.3       
+ [5] DBI_1.2.3          units_1.0-0        proxy_0.4-27       Rcpp_1.1.0        
+ [9] KernSmooth_2.23-26 grid_4.5.3         e1071_1.7-16       digest_0.6.37     
+[13] classInt_0.4-11    sf_1.1-0          

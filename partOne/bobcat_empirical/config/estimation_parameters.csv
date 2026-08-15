@@ -1,0 +1,16 @@
+parameter,value,units,classification,rationale
+bootstrap_replicates,1000,replicates,synthetic_assumed,Animal-level bootstrap size for 95 percent uncertainty intervals
+minimum_steps_distribution,30,steps,synthetic_assumed,Minimum valid steps for an animal-specific movement distribution estimate
+minimum_turns_distribution,25,turns,synthetic_assumed,Minimum turns for an animal-specific persistence estimate
+minimum_state_observations,500,observations,synthetic_assumed,Minimum stratum observations for a coarse state model
+short_cadence_state_count,3,states,synthetic_assumed,Three telemetry states for intervals up to five minutes
+long_cadence_state_count,2,states,synthetic_assumed,Two states when long GPS intervals cannot resolve three movement modes
+hmm_max_training_observations,30000,observations,synthetic_assumed,Equal-animal contiguous training cap for computationally stable HMM fitting
+hmm_max_iterations,60,iterations,synthetic_assumed,Maximum expectation-maximization iterations
+hmm_convergence_tolerance,0.0001,log_likelihood_relative_change,synthetic_assumed,HMM convergence rule
+issa_available_per_used,5,available_steps,synthetic_assumed,Controls per cleaned used step
+issa_max_used_per_animal,3000,used_steps,synthetic_assumed,Equalizing computational cap preventing heavily sampled animals from dominating
+issa_min_used_per_animal,100,used_steps,synthetic_assumed,Minimum observations for an animal-specific iSSA fit
+issa_min_controls_per_stratum,3,available_steps,synthetic_assumed,Minimum terrain-complete controls retained per matched set
+issa_min_interval_s,45,s,derived,Terrain selection is not fitted to one-second steps at 90 m raster resolution
+

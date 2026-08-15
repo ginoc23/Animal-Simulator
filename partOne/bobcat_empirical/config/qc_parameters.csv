@@ -1,0 +1,13 @@
+parameter,value,units,classification,rationale
+max_speed_m_s,15,m/s,synthetic_assumed,Generous screen for impossible GPS-derived speeds; not a locomotion parameter
+spike_speed_m_s,5,m/s,synthetic_assumed,Minimum speed on both sides of a candidate isolated GPS spike
+spike_detour_ratio,0.2,proportion,synthetic_assumed,Neighbor distance divided by two-leg distance for an out-and-back spike
+max_hdop,10,dimensionless,synthetic_assumed,Conservative rejection threshold for poor horizontal dilution of precision
+max_reported_accuracy_m,100,m,synthetic_assumed,Reject supplied error or accuracy estimates above 100 m
+regular_interval_tolerance,0.10,proportion,derived,Allows jitter around the empirically estimated dominant interval
+regular_interval_min_tolerance_s,1,s,synthetic_assumed,Minimum timestamp-jitter allowance
+gap_multiplier,3,multiple_of_dominant_interval,synthetic_assumed,Intervals above three scheduled intervals are gaps
+minimum_gap_threshold_s,1800,s,synthetic_assumed,Minimum continuity window for short-cadence burst collars
+full_day_min_span_h,18,h,synthetic_assumed,Minimum observed span for a coverage-eligible day
+full_day_min_coverage,0.70,proportion,synthetic_assumed,Minimum scheduled-step coverage for a coverage-eligible day
+

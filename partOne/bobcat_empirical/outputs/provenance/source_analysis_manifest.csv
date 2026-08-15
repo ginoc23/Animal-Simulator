@@ -1,0 +1,6 @@
+"copied_analysis","original_source_path","sha256","relationship"
+"provenance/source_analyses/02_download.R","C:/Users/ginoc/Desktop/Lynx_rufMove/02_download.R","61dfdf19688523d303aeb68f14e4b9d177df10d216903108d72ffcf6016ecaed","unaltered reference copy; adapted pipeline code is under R/"
+"provenance/source_analyses/03_cleanTracks.R","C:/Users/ginoc/Desktop/Lynx_rufMove/03_cleanTracks.R","d6711561abe1a93667474fa474b9c7cb265c2e0294a2b517e48319dfe84c3f02","unaltered reference copy; adapted pipeline code is under R/"
+"provenance/source_analyses/05_trackSummary.R","C:/Users/ginoc/Desktop/Lynx_rufMove/05_trackSummary.R","54e3441c689dab736c5670b5a408b35ff97065254704469bdef040be498473c9","unaltered reference copy; adapted pipeline code is under R/"
+"provenance/source_analyses/06_behavior.R","C:/Users/ginoc/Desktop/Lynx_rufMove/06_behavior.R","3c1443fa68d760853f11860ec21e548ebf4ead44b90b25785b6b8674014643e9","unaltered reference copy; adapted pipeline code is under R/"
+"provenance/source_analyses/07_movement.R","C:/Users/ginoc/Desktop/Lynx_rufMove/07_movement.R","37bb74a60953d46d29b70a3b4ab637a0e45bf0876114884b6a621110f93e0c61","unaltered reference copy; adapted pipeline code is under R/"

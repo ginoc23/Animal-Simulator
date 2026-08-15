@@ -1,0 +1,6 @@
+"study_id","cadence","rows","used_strata","animals","converged","error","terms"
+"5482391833","1_h",88146,14691,9,TRUE,"","log_step_m;step_m_km;cos_turn;elevation_100m;slope_10deg;ruggedness_10m;northness;eastness"
+"3226927440","1_min",25026,4171,4,TRUE,"","log_step_m;step_m_km;cos_turn;elevation_100m;slope_10deg;ruggedness_10m;northness;eastness"
+"2235625496","3_h",16170,2695,2,TRUE,"","log_step_m;step_m_km;cos_turn;elevation_100m;slope_10deg;ruggedness_10m;northness;eastness"
+"2636372210","4_h",115734,19289,29,TRUE,"","log_step_m;step_m_km;cos_turn;elevation_100m;slope_10deg;ruggedness_10m;northness;eastness"
+"5175345606","5_min",559230,93205,34,TRUE,"","log_step_m;step_m_km;cos_turn;elevation_100m;slope_10deg;ruggedness_10m;northness;eastness"
